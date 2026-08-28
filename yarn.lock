@@ -1516,7 +1516,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hexdrinker/pretext-native-core@workspace:^, @hexdrinker/pretext-native-core@workspace:packages/core":
+"@hexdrinker/pretext-native-core@npm:^0.0.2, @hexdrinker/pretext-native-core@workspace:packages/core":
   version: 0.0.0-use.local
   resolution: "@hexdrinker/pretext-native-core@workspace:packages/core"
   dependencies:
@@ -7641,7 +7641,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "pretext-native@workspace:packages/pretext-native"
   dependencies:
-    "@hexdrinker/pretext-native-core": "workspace:^"
+    "@hexdrinker/pretext-native-core": "npm:^0.0.2"
     "@types/jest": "npm:^29.5.0"
     "@types/react": "npm:^18.2.0"
     "@types/react-native": "npm:^0.73.0"

@@ -43,7 +43,7 @@
     "react-native": ">=0.71.0"
   },
   "dependencies": {
-    "@hexdrinker/pretext-native-core": "workspace:^"
+    "@hexdrinker/pretext-native-core": "^0.0.2"
   },
   "devDependencies": {
     "@types/jest": "^29.5.0",
